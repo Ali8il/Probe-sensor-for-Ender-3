@@ -9,7 +9,8 @@ This is an alternative to the BlTouch for the Ender 3 3d printer. It is possible
 # Why?
 My friend has an Ender 3 and I also had an Ender 3. Other probe sensors could cost up to 20 USD and I wanted to make one myself before, but didnt have the time. Now that I have one I am sharing it with other people.
 
-
+# How do I use it? 
+Screw it on to the stock print head and configure the Marlin firmware for it. Kinda basic but its designed around it.
 
 
 # How do I build it?
