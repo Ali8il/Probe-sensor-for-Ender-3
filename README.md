@@ -15,5 +15,7 @@ Screw it on to the stock print head and configure the Marlin firmware for it. Ki
 
 # How do I build it?
 You first print all the necessary files (any filament should work, except TPU for obvious reasons). Then you make the pcb using this guide, if the holes are too small then make the PCB ~150x bigger. https://www.youtube.com/watch?v=PLliKgzKKUI
+You can use the pcb schematic with a 3rd party service too! PCB files are in the PCB folder
+<img width="601" height="527" alt="image" src="https://github.com/user-attachments/assets/b897f959-bc51-42d9-ae4f-676d18491b32" />
 
 Then assemble the parts according to the assembly. Glue is not suggested for the flag holder or the flag itself, as those should be replaceable. Bend the pins on the PCB if they do not fit The pcb should be glued according to the assembly (can also be melted to it). After that, screw on the top screw and write the Marlin firmware with it using a INPUT_PULLUP declaration.
